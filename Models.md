@@ -1,16 +1,16 @@
 Model Diagram
 
-## Users
+### Users
 - id
 - first_name
 - facebook_id
 - twitter_id
 
-## Boards
+### Boards
 - id
 - name
 
-## Messages
+### Messages
 - id
 - text
 - author_id
