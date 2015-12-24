@@ -1,5 +1,3 @@
-Model Diagram
-
 ### Users
 - id
 - first_name
